@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="dam and river">
+  <title>dam and river</title>
+  <defs>
+    <clipPath id="c"><circle cx="32" cy="32" r="29.5"/></clipPath>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4A7A8E"/><stop offset="1" stop-color="#8FC3BA"/></linearGradient>
+    <linearGradient id="hl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff" stop-opacity=".7"/></linearGradient>
+    <filter id="st" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="6" result="n"/>
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  2.2 0 0 0 -0.6" result="na"/>
+      <feComposite in="SourceAlpha" in2="na" operator="arithmetic" k2="1" k3="-1" result="d"/>
+      <feColorMatrix in="d" type="matrix" values="0 0 0 0 1.000  0 0 0 0 1.000  0 0 0 0 1.000  0 0 0 34 -0.5"/>
+    </filter>
+    
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="64" height="64" fill="url(#sky)"/>
+    <path d="M0,26 H30 V64 H0Z" fill="#5E97A9"/><rect x="0" y="26" width="30" height="2" fill="#fff" opacity=".5"/><path d="M26,22 L36,22 L46,64 L22,64Z" fill="#EEE1CC"/><path d="M36,22 L46,64 L40,64 L33,22Z" fill="#CBB7A2"/><path d="M46,64 C48,54 54,52 64,50 V64Z" fill="#D8C7B0"/><path d="M44,62 C50,56 56,58 64,54" stroke="#AFD7D7" stroke-width="3" fill="none"/><path d="M6.0,12.0 Q25.2,14.0 54.0,14.0 Q25.2,11.6 6.0,12.0Z" fill="#F4FAF8" opacity=".55"/>
+  </g>
+  <circle cx="32" cy="32" r="29.5" fill="none" stroke="#F3E9D8" stroke-width="3"/>
+  <circle cx="32" cy="32" r="31.2" fill="none" stroke="#4A3C3F" stroke-width="1.4"/>
+</svg>
