@@ -192,15 +192,15 @@ Fire data, daily danger and spread modelling for the forests of ten Tunisian gov
 
 | | Award | Event | Year |
 |---|---|---|---|
-| <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | IEEE Remote Sensing Hackathon (IEEE MSE, IEEE INAT): Subsurface Eye | 2026 |
 | <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | MERIT Deviant Hackathon | 2026 |
 | <img src="assets/icons/moon.svg" width="22" height="22" alt="" /> | **3rd place, enterprise award** | ActInSpace 2026 (with Telnet Innovate) | 2026 |
 | <img src="assets/icons/moon.svg" width="22" height="22" alt="" /> | **4th place, finalist** | TRC 3.0 Hackathon: TANIT | 2026 |
 | | Participant | NASA Space Apps Challenge, Tunis: Dancing with the Rivers | 2026 |
 | | Participant | Innovara 8.0 | 2026 |
 | <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | MGIC Hackathon: Eco_Guard | 2025 |
-| <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | AGRIVERSE Hackathon 1.0 (IEEE MSE SB & INAT) | 2025 |
+| <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | IEEE AGRIVERSE Hackathon 1.0 (IEEE MSE SB & IEEE INAT SB): Subsurface Eye | 2025 |
 | | Galactic Problem Solver | NASA Space Apps Challenge | 2025 |
+| <img src="assets/icons/sun.svg" width="22" height="22" alt="" /> | **1st place** | IEEE FST GRS Remote Sensing Hackathon 1.0 | 2024 |
 
 ## <img src="assets/icons/palm.svg" width="30" height="30" alt="" /> Leadership and community
 
